@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mati4mati * welcome to my page</title>
+
+  <!-- Bootstrap 5 (CSS) por CDN -->
+  <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fontes do Google Fonts: uma estreita e forte (títulos/textos) e uma de "tela de computador antigo" -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Nosso CSS (fica depois do Bootstrap para poder sobrescrever) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-mati fixed-top">
+    <div class="container">
+      <a class="navbar-brand logo-mati glitch" href="#mati" data-texto="mati4mati">mati4mati</a>
+
+      <!-- Botão do menu no celular -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+              aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link link-menu" href="#mati">mati</a></li>
+          <li class="nav-item"><a class="nav-link link-menu" href="#gostos">gostos</a></li>
+          <li class="nav-item"><a class="nav-link link-menu" href="#musicas">músicas</a></li>
+          <li class="nav-item"><a class="nav-link link-menu" href="#fotos">fotos</a></li>
+          <li class="nav-item"><a class="nav-link link-menu" href="#camera">câmera</a></li>
+          <li class="nav-item"><a class="nav-link link-menu" href="#recados">recados</a></li>
+          <!-- Botão que troca o tema -->
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button id="botao-tema" class="botao-retro botao-pequeno" type="button">modo star</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Faixa de texto rolando (estilo anos 2000) -->
+  <div class="faixa-rolante">
+    <div class="faixa-texto">
+      * welcome 2 my page * no rules, just vibes * star mode: on * sign my guestbook * best viewed in any browser * turn it up * welcome 2 my page * no rules, just vibes * star mode: on * sign my guestbook * best viewed in any browser * turn it up *
+    </div>
+  </div>
+  <!-- Fita listrada decorativa -->
+  <div class="fita"></div>
+
+  <main>
+
+    <!-- ============ SEÇÃO 1: MATI ============ -->
+    <section id="mati" class="secao">
+      <div class="container">
+        <div class="janela-retro">
+          <div class="barra-janela">
+            <span>welcome.exe</span>
+            <span class="botoes-janela">_ ▢ ✕</span>
+          </div>
+
+          <div class="conteudo-janela text-center">
+            <div class="msn">
+              <div class="msn-avatar">m4m</div>
+              <div class="flex-grow-1">
+                <div><span class="msn-status"></span><span class="msn-nick">mati4mati</span> (online)</div>
+                <div class="msn-frase">~*~ ciência da computação + music + fashion + film ~*~</div>
+              </div>
+              <button id="botao-nudge" class="botao-retro botao-pequeno" type="button">chamar atenção!</button>
+            </div>
+            <h1 class="titulo-principal glitch" data-texto="welcome to mati4mati!">welcome to mati4mati!</h1>
+            <!-- Mensagem aleatória trocada pelo JavaScript -->
+            <p id="mensagem-boas-vindas" class="mensagem-boas-vindas">carregando...</p>
+            <div>
+              <button id="botao-mensagem" class="botao-retro" type="button">* nova mensagem</button>
+            </div>
+
+            <div class="row align-items-center mt-5 text-start">
+              <!-- Foto de perfil -->
+              <div class="col-md-4 text-center mb-5 mb-md-0">
+                <div class="moldura-perfil">
+                  <!-- Troque os dois src: a foto brat aparece no modo brat e a foto star no modo star -->
+                  <img src="img/perfil/perfil-brat.jpg" alt="Foto de perfil da Mati no modo brat" class="foto-perfil so-lime">
+                  <img src="img/perfil/perfil-star.jpg" alt="Foto de perfil da Mati no modo star" class="foto-perfil so-club">
+                </div>
+                <p class="legenda-foto">[ perfil.jpg ]</p>
+              </div>
+
+              <!-- Apresentação -->
+              <div class="col-md-8">
+                <h2 class="subtitulo">olá, eu sou a mati.</h2>
+                <p>
+                 mostrando o verdadeiro eu, seja bem vinndo ao meu space virtual
+                </p>
+                <p>
+                  <!-- Escreva aqui um resumo profissional: sua área, o que você faz e o que busca -->
+                  Faço ciência da computação e quero seguir a área de tecnologia por meio de concursos públicos.Também gostaria de
+                  ser o primeiro da minha familia a se formar em um curso superior. 
+                </p>
+
+                <ul class="lista-ficha">
+                  <li><strong>nome:</strong> Mati</li>
+                  <li><strong>área de atuação:</strong> estudante de ciência da computação</li>
+                  <li><strong>formação:</strong> ciência da computação (cursando) - (UDF)</li>
+                  <li><strong>localização:</strong> (Brasilía, Distrito Federal)</li>
+                </ul>
+
+                <!-- Competências: troque pelos seus pontos fortes -->
+                <div class="mb-3">
+                  <span class="tag">(contagiante)</span>
+                  <span class="tag">(educado)</span>
+                  <span class="tag">(fashionista)</span>
+                  <span class="tag">(lindo)</span>
+                </div>
+
+                <!-- Links profissionais: troque o href pelos seus links -->
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <a class="botao-retro botao-pequeno" href="mailto:seuemail@exemplo.com">e-mail</a>
+                  <a class="botao-retro botao-pequeno" href="#" target="_blank" rel="noopener">linkedin</a>
+                  <a class="botao-retro botao-pequeno" href="#" target="_blank" rel="noopener">portfólio</a>
+                </div>
+
+                <div class="d-flex flex-wrap gap-3 align-items-center">
+                  <!-- Relógio digital -->
+                  <div class="visor-led" title="Horário atual">
+                    tempo: <span id="relogio">00:00:00</span>
+                  </div>
+                  <!-- Contador de visitantes (só decoração!) -->
+                  <div class="visor-led" title="Contador decorativo">
+                    visitors: <span id="contador-visitantes">000000</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="decoracao-linha mt-4">* + * + * + * + *</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 2: GOSTOS ============ -->
+    <section id="gostos" class="secao">
+      <div class="container">
+        <div class="cabecalho-secao"><h2 class="titulo-secao">gostos</h2></div>
+        <p class="text-center texto-secao">spaces sobre mati e mathings.</p>
+
+        <!-- justify-content-center deixa a última linha centralizada -->
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card card-gosto h-100">
+              <div class="card-body text-center">
+                <div class="icone-card">.avi</div>
+                <h3 class="card-title">filmes e séries</h3>
+                <p class="membros">comunidade: 9.842 membros</p>
+                <p class="card-text">filmes que mudaram minha vida!</p>
+                <a href="blog.html#filmes" class="botao-retro botao-pequeno stretched-link">ler no blog →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card card-gosto h-100">
+              <div class="card-body text-center">
+                <div class="icone-card">.exe</div>
+                <h3 class="card-title">jogos</h3>
+                <p class="membros">comunidade: 5.310 membros</p>
+                <p class="card-text">jogos nichados que ninguém jogou a não ser eu.</p>
+                <a href="blog.html#jogos" class="botao-retro botao-pequeno stretched-link">ler no blog →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card card-gosto h-100">
+              <div class="card-body text-center">
+                <div class="icone-card">.jpg</div>
+                <h3 class="card-title">moda</h3>
+                <p class="membros">comunidade: 18.127 membros</p>
+                <p class="card-text">mati é fashion!</p>
+                <a href="blog.html#estetica" class="botao-retro botao-pequeno stretched-link">ler no blog →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card card-gosto h-100">
+              <div class="card-body text-center">
+                <div class="icone-card">.mp3</div>
+                <h3 class="card-title">hobbies</h3>
+                <p class="membros">comunidade: 4.964 membros</p>
+                <p class="card-text">mati e passatempos futeis que mati vai recomendar.</p>
+                <a href="blog.html#hobbies" class="botao-retro botao-pequeno stretched-link">ler no blog →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card card-gosto h-100">
+              <div class="card-body text-center">
+                <div class="icone-card">.txt</div>
+                <h3 class="card-title">MATHINGS</h3>
+                <p class="membros">comunidade: 38.005 membros</p>
+                <p class="card-text">mati mati mati! </p>
+                <a href="blog.html#interesses" class="botao-retro botao-pequeno stretched-link">ler no blog →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 3: MÚSICAS ============ -->
+    <section id="musicas" class="secao">
+      <div class="container">
+        <div class="cabecalho-secao"><h2 class="titulo-secao">músicas</h2></div>
+        <p class="text-center texto-secao">playlist para você se sentir mati.</p>
+
+        <div class="row g-4">
+          <!-- Player estilo MP3 antigo -->
+          <div class="col-12 col-lg-5">
+            <div class="player-mp3">
+              <div class="barra-janela">
+                <span>mati-player 2000</span>
+                <span class="botoes-janela">_ ✕</span>
+              </div>
+
+              <div class="player-corpo">
+                <img id="player-capa" class="player-capa" src="img/musicas/capa-1.jpg" alt="Capa do álbum tocando agora">
+
+                <!-- Visor com a música atual -->
+                <div class="player-visor">
+                  <div id="player-titulo" class="visor-titulo">escolha uma música</div>
+                  <div id="player-artista" class="visor-artista">---</div>
+                  <!-- Barrinhas que "dançam" quando a música toca -->
+                  <div id="equalizador" class="equalizador" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+
+                <p id="player-descricao" class="player-descricao">escolha uma música para ler o que ela significa para mati.</p>
+
+                <!-- Barra de progresso -->
+                <input id="player-progresso" class="form-range" type="range" min="0" max="100" value="0" aria-label="Progresso da música">
+                <div class="d-flex justify-content-between visor-tempo">
+                  <span id="tempo-atual">0:00</span>
+                  <span id="tempo-total">0:00</span>
+                </div>
+
+                <!-- Botões de controle -->
+                <div class="player-botoes">
+                  <button id="botao-anterior" class="botao-retro botao-pequeno" type="button" aria-label="Música anterior">|&lt;</button>
+                  <button id="botao-play" class="botao-retro" type="button" aria-label="Tocar ou pausar">▶</button>
+                  <button id="botao-proxima" class="botao-retro botao-pequeno" type="button" aria-label="Próxima música">&gt;|</button>
+                </div>
+
+                <!-- Volume -->
+                <div class="player-volume">
+                  vol <input id="player-volume" class="form-range" type="range" min="0" max="100" value="70" aria-label="Volume">
+                </div>
+
+                <p id="player-aviso" class="player-aviso"></p>
+              </div>
+            </div>
+
+            <!-- Elemento de áudio (invisível). O JavaScript controla ele. -->
+            <audio id="audio" preload="none"></audio>
+          </div>
+
+          <!-- Lista de músicas (criada pelo JavaScript a partir do array "musicas") -->
+          <div class="col-12 col-lg-7">
+            <div class="janela-retro">
+              <div class="barra-janela">
+                <span>playlist.m3u</span>
+                <span class="botoes-janela">_ ▢ ✕</span>
+              </div>
+              <div class="conteudo-janela">
+                <ul id="lista-musicas" class="lista-musicas"></ul>
+            
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 4: FOTOS ============ -->
+    <section id="fotos" class="secao">
+      <div class="container">
+        <div class="cabecalho-secao"><h2 class="titulo-secao">fotos</h2></div>
+        <p class="text-center texto-secao">clica em uma foto pra ampliar. cada modo (brat e star) tem o seu próprio álbum!</p>
+
+        <div class="album">
+          <div class="row g-4 so-lime">
+            <!-- Cada foto fica em uma coluna. Troque os "src" pelas suas imagens. -->
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/brat-1.jpg" alt="Foto 1" class="foto-galeria">
+                  <span class="carimbo">matiperfeito</span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/brat-2.jpg" alt="Foto 2" class="foto-galeria">
+                  <span class="carimbo">ilymati</span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/brat-3.jpg" alt="Foto 3" class="foto-galeria">
+                  <span class="carimbo">matilindo</span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/brat-4.jpg" alt="Foto 4" class="foto-galeria">
+                  <span class="carimbo">mff</span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/brat-5.jpg" alt="Foto 5" class="foto-galeria">
+                  <span class="carimbo">eaeaph</span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/brat-6.jpg" alt="Foto 6" class="foto-galeria">
+                  <span class="carimbo">mati</span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="row g-4 so-club">
+            <!-- Cada foto fica em uma coluna. Troque os "src" pelas suas imagens. -->
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/star-1.jpg" alt="Foto star 1" class="foto-galeria">
+                  <span class="carimbo"></span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/star-2.jpg" alt="Foto star 2" class="foto-galeria">
+                  <span class="carimbo"></span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/star-3.jpg" alt="Foto star 3" class="foto-galeria">
+                  <span class="carimbo">/span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/star-4.jpg" alt="Foto star 4" class="foto-galeria">
+                  <span class="carimbo"></span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/star-5.jpg" alt="Foto star 5" class="foto-galeria">
+                  <span class="carimbo"></span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+            <div class="col-6 col-md-4">
+              <figure class="polaroid">
+                <div class="foto-wrap">
+                  <img src="img/fotos/star-6.jpg" alt="Foto star 6" class="foto-galeria">
+                  <span class="carimbo"></span>
+                </div>
+                <figcaption></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEÇÃO 5: CÂMERA ============ -->
+    <section id="camera" class="secao">
+      <div class="container">
+        <div class="cabecalho-secao"><h2 class="titulo-secao">câmera</h2></div>
+        <p class="text-center texto-secao">
+          liga a câmera, escolhe o filtro e tira a sua foto. as fotos ficam só no seu navegador: nada é enviado pra lugar nenhum.
+        </p>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+
+            <!-- Corpo da "câmera digital" -->
+            <div id="camera-corpo" class="camera-corpo">
+              <div class="camera-topo">
+                <span>MATI-CAM 3.2 MEGAPIXELS</span>
+                <span class="camera-led" title="Luz de gravação"></span>
+              </div>
+
+              <!-- Visor -->
+              <div class="visor-camera">
+                <video id="camera-video" autoplay playsinline muted></video>
+
+                <!-- Mensagem quando a câmera está desligada -->
+                <div class="camera-desligada">
+                  <div>[ camera off ]</div>
+                  <small>aperte "ligar câmera" abaixo</small>
+                </div>
+
+                <!-- Detalhes do visor -->
+                <div class="camera-mira"></div>
+                <div class="camera-info camera-info-topo">
+                  <span class="camera-rec">● REC</span>
+                  <span>BAT ▮▮▮</span>
+                </div>
+                <div class="camera-info camera-info-base">
+                  <span>AUTO</span>
+                  <span id="camera-hora">00:00</span>
+                </div>
+
+                <!-- Contagem regressiva do timer -->
+                <div id="camera-contagem" class="camera-contagem"></div>
+                <!-- Flash branco -->
+                <div id="camera-flash" class="camera-flash"></div>
+              </div>
+
+              <!-- Avisos (erros de permissão etc.) -->
+              <div id="camera-aviso" class="alert alert-camera d-none mt-3 mb-0" role="alert"></div>
+
+              <!-- Controles -->
+              <div class="camera-controles">
+                <button id="botao-ligar-camera" class="botao-retro" type="button">ligar câmera</button>
+                <button id="botao-tirar-foto" class="botao-obturador" type="button" aria-label="Tirar foto" disabled></button>
+                <button id="botao-trocar-camera" class="botao-retro" type="button" title="Alternar entre câmera frontal e traseira">trocar câmera</button>
+              </div>
+
+              <!-- Opções (componentes do Bootstrap) -->
+              <div class="row g-3 align-items-center camera-opcoes">
+                <div class="col-12 col-md-5">
+                  <label for="camera-filtro" class="form-label mb-1">filtro</label>
+                  <select id="camera-filtro" class="form-select form-select-sm">
+                    <option value="normal">normal</option>
+                    <option value="pretobranco">p&b</option>
+                    <option value="acido">brat</option>
+                    <option value="amarelo">amarelo mati</option>
+                    <option value="estourado">indie kid</option>
+                    <option value="rio">rio de janeiro</option>
+                  </select>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" role="switch" id="camera-timer">
+                    <label class="form-check-label" for="camera-timer">timer 3s</label>
+                  </div>
+                </div>
+                <div class="col-6 col-md-4">
+                  <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" role="switch" id="camera-data" checked>
+                    <label class="form-check-label" for="camera-data">carimbo de data</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Canvas escondido: é nele que a foto é "revelada" -->
+            <canvas id="camera-canvas" class="d-none"></canvas>
+          </div>
+        </div>
+
+        <!-- Fotos tiradas -->
+        <div class="mt-5">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+            <h3 class="subtitulo-pagina">galeria <span id="contador-fotos" class="badge badge-contador">0</span></h3>
+            <button id="botao-limpar-fotos" class="botao-retro botao-pequeno" type="button">apagar todas</button>
+          </div>
+          <p id="texto-sem-fotos" class="texto-vazio">nenhuma foto ainda. liga a câmera e clica no botão vermelho!</p>
+          <div id="caixa-fotos" class="row g-3"></div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ SEÇÃO 6: MURAL DE RECADOS ============ -->
+    <section id="recados" class="secao">
+      <div class="container">
+        <div class="cabecalho-secao"><h2 class="titulo-secao">recados</h2></div>
+        <p class="text-center texto-secao">deixe o seu scrap no mural, como no orkut e nos livros de visita de antigamente.</p>
+
+        <div class="row g-4">
+          <!-- Formulário -->
+          <div class="col-12 col-lg-4">
+            <div class="janela-retro">
+              <div class="barra-janela">
+                <span>novo_recado.exe</span>
+                <span class="botoes-janela">_ ▢ ✕</span>
+              </div>
+              <div class="conteudo-janela">
+                <form id="form-recado" autocomplete="off">
+                  <div class="mb-3">
+                    <label for="recado-nome" class="form-label">seu nome</label>
+                    <input id="recado-nome" class="form-control" type="text" maxlength="30" placeholder="como você quer ser chamado(a)?" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="recado-humor" class="form-label">vibe</label>
+                    <select id="recado-humor" class="form-select">
+                      <option value="&lt;3">&lt;3 carinho</option>
+                      <option value="**">** brilho</option>
+                      <option value="!!">!! energia</option>
+                      <option value="B)">B) estilo</option>
+                      <option value="~">~ música</option>
+                    </select>
+                  </div>
+
+                  <div class="mb-1">
+                    <label for="recado-mensagem" class="form-label">recado</label>
+                    <textarea id="recado-mensagem" class="form-control" rows="4" maxlength="200" placeholder="escreva aqui..." required></textarea>
+                  </div>
+                  <div class="text-end mb-3 contador-letras"><span id="contador-letras">0</span>/200</div>
+
+                  <button class="botao-retro" type="submit">colar no mural</button>
+                  <p id="aviso-recado" class="aviso-recado" role="status"></p>
+                </form>
+                <p class="dica-edicao">
+                  os recados ficam salvos só neste navegador (o site não tem servidor).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mural -->
+          <div class="col-12 col-lg-8">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+              <h3 class="subtitulo-pagina">mural de amigos <span id="contador-recados" class="badge badge-contador">0</span></h3>
+              <button id="botao-limpar-recados" class="botao-retro botao-pequeno" type="button">limpar mural</button>
+            </div>
+            <p id="texto-sem-recados" class="texto-vazio d-none">o mural está vazio. seja a primeira pessoa a deixar um recado!</p>
+            <div id="caixa-recados" class="row g-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <div class="fita"></div>
+  <footer class="rodape">
+    <p class="rodape-titulo">mati4mati * 2000-sempre</p>
+    <p class="rodape-pequeno"><a class="segredo" href="secreto.html">©</a> mati4mati · best viewed with the volume up</p>
+  </footer>
+
+  <!-- ============ MODAL PARA AMPLIAR FOTOS ============ -->
+  <div class="modal fade" id="modalFoto" tabindex="-1" aria-labelledby="tituloModalFoto" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-retro">
+        <div class="barra-janela">
+          <span id="tituloModalFoto">foto</span>
+          <button type="button" class="btn-close-retro" data-bs-dismiss="modal" aria-label="Fechar">✕</button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="foto-ampliada" src="" alt="Foto ampliada" class="img-fluid foto-ampliada">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botão de voltar ao topo -->
+  <button id="botao-topo" class="botao-topo" type="button" aria-label="Voltar ao topo">▲</button>
+
+  <!-- Bootstrap 5 (JS) por CDN -->
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- Nosso JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
